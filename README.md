@@ -32,12 +32,19 @@ A package is classified using these rules:
 
 ## How to Run
 
-Run the unit tests:
+1. Clone the repository - git clone https://github.com/arunkumar072686/coding_solution.git
+
+   cd coding_solution
+
+
+
+2. Run the unit tests:
 
 ```bash
 python3 -m pytest test_package_classifer.py -v
 
 ```
-This should result in test execution like shown below
+3. This should result in test execution like shown below
 
 ![alt text](image.png)
+
